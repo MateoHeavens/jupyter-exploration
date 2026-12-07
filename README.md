@@ -47,6 +47,6 @@ Abraham-Barreto-AI-Portfolio/
 Each project folder has its own README, the notebook with outputs, and a `results/` folder of saved figures.
 
 ## Contact
-- Email: YOUR_EMAIL_HERE
-- LinkedIn: YOUR_LINKEDIN_URL_HERE
+- Email: Abrahamchoxx04@gmail.com
+- LinkedIn:
 - GitHub: [github.com/MateoHeavens](https://github.com/MateoHeavens)
